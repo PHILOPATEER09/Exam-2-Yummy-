@@ -1,0 +1,109 @@
+
+#sidebar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100px;      
+    height: 100vh;      
+    background-color: white;
+    color: black;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center; 
+    gap: 20px;
+    z-index: 2000;
+}
+#head{
+  color: black;
+  background-color: rgb(7, 7, 7);
+}
+
+
+
+
+#toggleBtn {
+    border: none;
+    background: black ;
+
+}
+
+
+
+
+#bodyy {
+    background: black;
+    height: 100vh;
+    margin-left: 100px; 
+
+}
+
+
+
+
+
+.offcanvas-start {
+    width: 300px !important;
+   
+}
+
+
+
+.offcanvas-body li {
+    color: rgb(255, 255, 255) !important;
+    margin-left: 90px;
+}
+
+
+.offcanvas-start {
+    transform: translateX(-100%);
+    transition: transform 0.50s ease;
+}
+.offcanvas-body .nav-link {
+    color: rgb(255, 255, 255) !important; 
+}
+.offcanvas-start.show {
+    transform: translateX(0);
+}
+
+
+.menu-items .nav-item {
+    opacity: 0;
+    transform: translateY(30px);
+    animation: slideUp 0.5s ease forwards;
+}
+.menu-items .nav-item:nth-child(1) { animation-delay: 0.15s; }
+.menu-items .nav-item:nth-child(2) { animation-delay: 0.30s; }
+.menu-items .nav-item:nth-child(3) { animation-delay: 0.45s; }
+.menu-items .nav-item:nth-child(4) { animation-delay: 0.60s; }
+
+@keyframes slideUp {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+
+
+.gallery{
+
+display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+
+
+}
+
+.gallery img{
+   width: 400px;
+      height: 400px;
+      object-fit: cover;
+      border-radius: 8px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+
+
+
